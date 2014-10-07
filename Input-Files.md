@@ -2,13 +2,13 @@ Description of input
 ====================
 
 
-FAST requires (1) [data files](#Data-files) and a (2) [configuration](#Configuration) file. 
+FAST requires (1) [data files](#Data-files) and a (2) [configuration](#configuration) file. 
 
 
 #Data files
-The data files are the observations used for training and testing.
+The data files are the student observations used for training and testing.
 Data files are delimited by tab (\t) or comma (,). 
-Data files have names with the pattern  ```prefix-X-suffix``` (e.g. train0.txt). X is a number from 0 to ```numFolds```. Details can be seen in ```CONFIGURING FAST!```.
+Data files have names with the pattern  ```prefix-X-suffix``` (e.g. train0.txt). X is a number from 0 to ```numFolds```.
 
 IMPORTANT:
 * The input requires a line per observation. The input only requires that lines are sorted by time within a student. This means that the order of students or Knowledge Components (KCs)  doesn't matter as long as the input is sorted over time. 
