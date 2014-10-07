@@ -2,7 +2,7 @@ Description of input
 ====================
 
 
-FAST requires (1) [data files](#Data-files) and a (2) [[configuration|#configuration]] file. 
+FAST requires (1) [data files](#Data-files) and a (2) [configuration](#Configuration) file. 
 
 
 #[Data files]
@@ -59,7 +59,7 @@ If you have the kind of data split where some beginning records from a student-s
 
 
 
-# <a name="datafiles"></a>Configuration
+#[Configuration]
 * We provided some example configuration file in input/XXX.conf with some default values. However, you could add other options into the file according to your need.
 * Here are the basic options:
 
