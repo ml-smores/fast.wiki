@@ -2,7 +2,7 @@ Description of input
 ====================
 
 
-FAST requires (1) [[data files|#datafiles]] and a (2) [[configuration|#configuration] file. 
+FAST requires (1) [[data files|#datafiles]] and a (2) [[configuration|#configuration]] file. 
 
 
 # <a name="datafiles"></a> Data files
