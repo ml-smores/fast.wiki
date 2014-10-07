@@ -1,8 +1,5 @@
-Running FAST
-============
+#Quick Start
 
-Quick Start
-------------
 
 1. Download the latest release [here] (https://github.com/ml-smores/fast/releases).
 2. Decompress the file.  It includes sample data for getting you started quickly.
@@ -11,7 +8,7 @@ Quick Start
 
 Congratulations! You just trained a student model (with student and item features) using state of the art technology.
 
-Learn about:
+# More information
 * [[Input Files|Input Files]]
 * [[Output Files|Output Files]]
 * [[Compiling and Eclipse Setup|Compiling]]
