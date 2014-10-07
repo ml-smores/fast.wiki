@@ -1,11 +1,9 @@
-Description of input
-====================
-
+# Description of input
 
 FAST requires (1) [data files](#Data-files) and a (2) [configuration](#configuration) file. 
 
 
-#Data files
+##Data files
 The data files are the student observations used for training and testing.
 Data files are delimited by tab (\t) or comma (,). 
 Data files have names with the pattern  ```prefix-X-suffix``` (e.g. train0.txt). X is a number from 0 to ```numFolds```.
@@ -16,8 +14,8 @@ IMPORTANT:
 * The test file should have the same feature columns (indicated by features_XXX or *features_XXX) as train file.
 
 
-MANDATORY COLUMNS:
------------
+### MANDATORY COLUMNS:
+
 * student COLUMN:
 Integer or string.  
 This column identifies sequences. 
@@ -34,8 +32,7 @@ correct | incorrect
 We only support binary HMMs.
 
 
-OPTIONAL COLUMNS:
------------
+### OPTIONAL COLUMNS:
 * FEATURE COLUMNS:
 Feature columns should have prefix features_ or *features_.
     * Features must be numeric.  This is not a limitation, because string or categorical variables can be coded as binary features.  For example if you have a single feature that may take values red, green and blue, you could encode this as two different features (red = {0|1}, green={0,1}), or as three binary features (blue={0,1}).
