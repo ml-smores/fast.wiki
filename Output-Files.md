@@ -7,7 +7,7 @@ If the evaluation process outputs "ERROR: #files should be numFolds * numRuns!",
 
 * "XXX.eval" FILE and "evaluation.log" FILE
 "XXX.eval" file includes the current evaluation while "evaluation.log" maintains the log of each time's evaluation.OUTPUT FILE
-===========
+
 
 * "XXX.pred" FILE
 The three columns actualLabel,predLabel, predProb are: actual student responses(correct or incorrect), predicted student responses and predicted probability of getting correct responses.
