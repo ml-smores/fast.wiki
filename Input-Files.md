@@ -2,10 +2,10 @@ Description of input
 ====================
 
 
-FAST requires (1) [[data files|#datafiles]] and a (2) [[configuration|#configuration]] file. 
+FAST requires (1) [[data files]](#Data-files) and a (2) [[configuration|#configuration]] file. 
 
 
-# <a name="datafiles"></a> Data files
+#[Data files]
 The data files are the observations used for training and testing.
 Data files are delimited by tab (\t) or comma (,). 
 Data files have names with the pattern  ```prefix-X-suffix``` (e.g. train0.txt). X is a number from 0 to ```numFolds```. Details can be seen in ```CONFIGURING FAST!```.
