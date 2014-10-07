@@ -2,10 +2,13 @@ Description of input
 ====================
 
 
-FAST requires a configuration file that specifies training and testing file(s). 
+FAST requires (1) [[data files|#datafiles]] and a (2) [[configuration|#configuration] file. 
 
-The training and testing files should be delimited by tab(\t) or comma (,). 
-These files should have names with the pattern  ```prefix-X-suffix``` (e.g. train0.txt). X is a number from 0 to ```numFolds```. Details can be seen in ```CONFIGURING FAST!```.
+
+# <a name="datafiles"></a> Data files
+The data files are the observations used for training and testing.
+Data files are delimited by tab (\t) or comma (,). 
+Data files have names with the pattern  ```prefix-X-suffix``` (e.g. train0.txt). X is a number from 0 to ```numFolds```. Details can be seen in ```CONFIGURING FAST!```.
 
 IMPORTANT:
 * The input requires a line per observation. The input only requires that lines are sorted by time within a student. This means that the order of students or Knowledge Components (KCs)  doesn't matter as long as the input is sorted over time. 
@@ -56,9 +59,7 @@ If you have the kind of data split where some beginning records from a student-s
 
 
 
-CONFIGURING FAST!
-================
-* See the details of configuration options: by command "java hmmfeatures/Run -help" or by src/hmmfeatures/Opts.java file
+# <a name="datafiles"></a>Configuration
 * We provided some example configuration file in input/XXX.conf with some default values. However, you could add other options into the file according to your need.
 * Here are the basic options:
 
@@ -78,4 +79,6 @@ CONFIGURING FAST!
 		
 	File will be named by trainInFilePrefix(testInFilePrefix) + id + inFileSuffix with id equals to current fold id (starting from 0). For example, if numFolds=5, trainInFilePrefix=train, testInFilePrefix=test, and inFileSuffix=.txt, then there should be 5 pairs of train and test files in the inDir and they should be named by train0.txt, train1.txt...train4.txt, and test0.txt, test1.txt ... test4.txt.
 
+
+* See the details of configuration options: by command "java hmmfeatures/Run -help" or by src/hmmfeatures/Opts.java file
 
