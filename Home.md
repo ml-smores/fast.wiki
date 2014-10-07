@@ -14,4 +14,4 @@ Congratulations! You just trained a student model (with student and item feature
 Learn about:
 * [[Input Files|Input Files]]
 * [[Output Files|Output Files]]
-* Compiling and Eclipse Setup
+* [[Compiling and Eclipse Setup||Compiling]]
