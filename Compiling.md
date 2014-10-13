@@ -12,7 +12,7 @@ FAST uses [Maven](http://maven.apache.org/) to manage external dependencies and 
 
 Alternatively, you can follow the generic instructions [here](http://maven.apache.org/download.cgi#Installation).
 
-To compile FAST, you just need to run from the source directory:
+To compile FAST from the command line,  from the source directory run:
 `mvn compile`
 
 Eclipse Set-Up
