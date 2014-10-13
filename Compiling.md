@@ -3,8 +3,11 @@ Compiling
 
 FAST uses [Maven](http://maven.apache.org/) to manage external dependencies and build dependencies. The easiest way:
 1. Install [Homebrew](http://brew.sh/)
+
 2. Install Maven: 
 `brew install maven`
+
+
 
 Alternatively, you can follow the generic instructions [here](http://maven.apache.org/download.cgi#Installation).
 
