@@ -60,8 +60,7 @@ If you have the kind of data split where some beginning records from a student-s
 * We provided some example configuration file in input/XXX.conf with some default values. However, you could add other options into the file according to your need.
 * Here are the basic options:
 
-	* basicModelName: FAST|KT  Would choose whether to run Knowledge Tracing or FAST (Now by default, when you run FAST, it only parameterizes the emission probabilities. We will release the version allowing parameterizing also transition probabilities soon).
-	* modelName: It could be any string you like.
+	* modelName: FAST|KT  Would choose whether to run Knowledge Tracing or FAST (Now by default, when you run FAST, it only parameterizes the emission probabilities. We will release the version allowing parameterizing also transition probabilities soon).
 	* allowForget: True|False. If allowForget=false, then p(forget)=0, i.e. p(unknown|known)=0.
 	
 	* inDir: input files' directory. By default, training file: train0.txt; testing file: test0.txt.
