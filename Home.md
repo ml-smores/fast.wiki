@@ -12,4 +12,4 @@ Congratulations! You just trained a student model (with student and item feature
 * [[Input Files|Input Files]]
 * [[Output Files|Output Files]]
 * [[Compiling and Eclipse Setup|Compiling]]
-* [[Error Message|Error Message]]
+* [[Error Messages|Error Messages]]
