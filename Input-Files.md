@@ -76,5 +76,5 @@ If you have the kind of data split where some beginning records from a student-s
 	File will be named by trainInFilePrefix(testInFilePrefix) + id + inFileSuffix with id equals to current fold id (starting from 0). For example, if numFolds=5, trainInFilePrefix=train, testInFilePrefix=test, and inFileSuffix=.txt, then there should be 5 pairs of train and test files in the inDir and they should be named by train0.txt, train1.txt...train4.txt, and test0.txt, test1.txt ... test4.txt.
 
 
-* See the details of configuration options: by command "java hmmfeatures/Run -help" or by src/hmmfeatures/Opts.java file
+* See the details of configuration options: by command "java -jar fast-1.0.2-final.jar -help", or by command "java fast/experimenter/Run -help"(under target/classes directory) or by src/hmmfeatures/Opts.java file.
 
