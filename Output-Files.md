@@ -2,6 +2,8 @@ OUTPUT FILE
 ===========
 
 * "XXX.pred"  
+Currently, it is ordered by KC, student (and preserving the record order within a KC-student), which may not be consistent with the original ordering in test set. We are working on a new version to print out KC and student for matching.
+
 The three columns actualLabel,predLabel, predProb are: 
    * actual student responses(correct or incorrect)
    * predicted student responses
