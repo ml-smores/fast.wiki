@@ -66,7 +66,7 @@
 			BufferedWriter trainPredWriter)`  
 
 ## fast.data
-DataPointList: changed the constructor.  
-DataPoint: changed constructors; added a new function getSkill().
+DataPointList.java: changed the constructor.  
+DataPoint.java: changed constructors; added a new function getSkill().
 
 
