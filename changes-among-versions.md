@@ -1,6 +1,6 @@
 ---- from 1.1.0 to 1.1.1  ------
 
-* fast.experimenter.Run
+* fast.experimenter.Run  
 1.1.1: 
 public void predictOneHmm(FeatureHMM hmm, String kcName,
 			ArrayList<String> aHmmSequence, ArrayList<Double> probs,
