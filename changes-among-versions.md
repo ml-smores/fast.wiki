@@ -1,5 +1,5 @@
----- from 1.1.0 to 1.1.1  ------  
-* fast.experimenter.Run  
+# Changes from 1.1.0 to 1.1.1
+## fast.experimenter.Run
 
 1.1.1:  
 `public void predictOneHmm(FeatureHMM hmm, String kcName,
@@ -13,7 +13,7 @@
 			ArrayList<Integer> labels, ArrayList<Integer> actualLabels,
 			ArrayList<Integer> trainTestIndicators, ArrayList<double[]> features)` 
 
-* fast.experimenter.Predict  
+## fast.experimenter.Predict
 
 1.1.1:  
 `public void doPredict(FeatureHMM hmm, StudentList testSequences,
