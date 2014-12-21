@@ -11,6 +11,7 @@
 			ArrayList<String> aHmmSequence, ArrayList<Double> probs,
 			ArrayList<Integer> labels, ArrayList<Integer> actualLabels,
 			ArrayList<Integer> trainTestIndicators, ArrayList<double[]> features)` 
+
 * fast.experimenter.Predict  
 1.1.1:  
 `public int doPredict(FeatureHMM hmm, StudentList testSequences,
