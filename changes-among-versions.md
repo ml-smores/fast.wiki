@@ -14,11 +14,25 @@
 
 * fast.experimenter.Predict  
 1.1.1:  
-`public int doPredict(FeatureHMM hmm, StudentList testSequences,
+`public void doPredict(FeatureHMM hmm, StudentList testSequences,
 			ArrayList<Double> probs, ArrayList<Integer> labels,
-			ArrayList<Integer> actualLabels, ArrayList<Integer> trainTestIndicator)`  
+			ArrayList<Integer> actualLabels, ArrayList<Integer> trainTestIndicator,
+			ArrayList<String> students, ArrayList<String> kcs)`  
 1.1.0, deprecated:  
 `public int doPredict(FeatureHMM hmm, StudentList testSequences,
 			ArrayList<Double> probs, ArrayList<Integer> labels,
 			ArrayList<Integer> actualLabels, ArrayList<Integer> trainTestIndicator,
-			int lineID, String KCName)`
+			int lineID, String KCName)`  
+1.1.1:  
+`public void doPredictAndWritePredFile(FeatureHMM hmm,
+			StudentList testSequences, ArrayList<Double> probs,
+			ArrayList<Integer> labels, ArrayList<Integer> actualLabels,
+			ArrayList<Integer> trainTestIndicators, ArrayList<String> students,
+			ArrayList<String> kcs, BufferedWriter predWriter,
+			BufferedWriter trainPredWriter)`  
+1.1.0, deprecated:  
+`public void doPredictAndWritePredFile(FeatureHMM hmm, StudentList testSequences,
+			ArrayList<Double> probs, ArrayList<Integer> labels,
+			ArrayList<Integer> actualLabels, ArrayList<Integer> trainTestIndicators,
+			int lineID, String KCName, BufferedWriter predWriter,
+			BufferedWriter trainPredWriter)`  
