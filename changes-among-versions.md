@@ -12,12 +12,12 @@
 			ArrayList<Integer> labels, ArrayList<Integer> actualLabels,
 			ArrayList<Integer> trainTestIndicators, ArrayList<double[]> features)` 
 * fast.experimenter.Predict  
-[1.1.1] public int doPredict(FeatureHMM hmm, StudentList testSequences,
+1.1.1:  
+`public int doPredict(FeatureHMM hmm, StudentList testSequences,
+			ArrayList<Double> probs, ArrayList<Integer> labels,
+			ArrayList<Integer> actualLabels, ArrayList<Integer> trainTestIndicator)`  
+1.1.0, deprecated:  
+`public int doPredict(FeatureHMM hmm, StudentList testSequences,
 			ArrayList<Double> probs, ArrayList<Integer> labels,
 			ArrayList<Integer> actualLabels, ArrayList<Integer> trainTestIndicator,
-			int lineID, String KCName)  
-[1.1.0, deprecated]
-public int doPredict(FeatureHMM hmm, StudentList testSequences,
-			ArrayList<Double> probs, ArrayList<Integer> labels,
-			ArrayList<Integer> actualLabels, ArrayList<Integer> trainTestIndicator,
-			int lineID, String KCName)
+			int lineID, String KCName)`
