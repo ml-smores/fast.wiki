@@ -5,7 +5,7 @@
 			ArrayList<Integer> labels, ArrayList<Integer> actualLabels,
 			ArrayList<Integer> trainTestIndicators, **ArrayList<String> students**,
 			**ArrayList<String> kcs**, ArrayList<double[]> features)  
-_[1.1.0, deprecated] _
+_[1.1.0, deprecated]  
 public void predictOneHmm(FeatureHMM hmm, String kcName,_
 			_ArrayList<String> aHmmSequence, ArrayList<Double> probs,_
 			_ArrayList<Integer> labels, ArrayList<Integer> actualLabels,_
