@@ -39,6 +39,20 @@
 			int lineID, String KCName, ArrayList<double[]> features)`
 
 1.1.1:  
+`public void doPredict(FeatureHMM hmm, StudentList testSequences,
+			ArrayList<ArrayList<Double>> studentListProbs,
+			ArrayList<ArrayList<Integer>> studentListLabels,
+			ArrayList<ArrayList<Integer>> studentListActualLabels,
+			ArrayList<Integer> studentIndexList)`
+
+1.1.0, deprecated:  
+`public void doPredict(FeatureHMM hmm, StudentList testSequences,
+			ArrayList<ArrayList<Double>> studentListProbs,
+			ArrayList<ArrayList<Integer>> studentListLabels,
+			ArrayList<ArrayList<Integer>> studentListActualLabels,
+			ArrayList<Integer> studentIndexList, String KCName)`  
+
+1.1.1:  
 `public void doPredictAndWritePredFile(FeatureHMM hmm,
 			StudentList testSequences, ArrayList<Double> probs,
 			ArrayList<Integer> labels, ArrayList<Integer> actualLabels,
