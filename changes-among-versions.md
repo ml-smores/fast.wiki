@@ -1,5 +1,9 @@
 # Changes from 1.1.0 to 1.1.1
 ## fast.experimenter.Run
+1.1.1: Several places have been changed to  
+`predWriter.write("actualLabel,predLabel,predProb,student,kc\n");`  
+1.1.0, deprecated:  
+`predWriter.write("actualLabel,predLabel,predProb\n");`
 
 1.1.1:  
 `public void predictOneHmm(FeatureHMM hmm, String kcName,
@@ -65,8 +69,34 @@
 			int lineID, String KCName, BufferedWriter predWriter,
 			BufferedWriter trainPredWriter)`  
 
+## fast.experimenter.Experimenter  
+Following function has been removed:
+`public FeatureHMM doTrain(StudentList trainSequences, StudentList devSequences,
+			String skillName)`  
+
+## fast.experimenter.Opts  
+Several options (not affecting .conf) have been deprecated.
+
+## fast.experimenter.Evaluation  
+1.1.1:  
+`public void doEvaluationAndWritePred(FeatureHMM hmm,
+			StudentList testSequences, ArrayList<Double> probs,
+			ArrayList<Integer> labels, ArrayList<Integer> actualLabels,
+			ArrayList<Integer> trainTestIndicators, ArrayList<String> students,
+			ArrayList<String> kcs, BufferedWriter predWriter,
+			BufferedWriter trainPredWriter)`  
+1.1.0, deprecated:  
+`public int doEvaluationAndWritePred(ArrayList<Double> probs,
+			ArrayList<Integer> labels, ArrayList<Integer> actualLabels,
+			ArrayList<Integer> trainTestIndicator)`  
+
 ## fast.data
 DataPointList.java: changed the constructor.  
 DataPoint.java: changed constructors; added a new function getSkill().
+
+## fast.hmmfeatures
+BaumWelchLearner: following function is deprecated  
+`public void writeDeltaPCorrect(FeatureHMM hmm,
+			List<? extends List<DataPoint>> sequences)`
 
 
