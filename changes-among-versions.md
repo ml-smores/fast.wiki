@@ -43,8 +43,7 @@
 			ArrayList<ArrayList<Double>> studentListProbs,
 			ArrayList<ArrayList<Integer>> studentListLabels,
 			ArrayList<ArrayList<Integer>> studentListActualLabels,
-			ArrayList<Integer> studentIndexList)`
-
+			ArrayList<Integer> studentIndexList)`  
 1.1.0, deprecated:  
 `public void doPredict(FeatureHMM hmm, StudentList testSequences,
 			ArrayList<ArrayList<Double>> studentListProbs,
@@ -65,4 +64,9 @@
 			ArrayList<Integer> actualLabels, ArrayList<Integer> trainTestIndicators,
 			int lineID, String KCName, BufferedWriter predWriter,
 			BufferedWriter trainPredWriter)`  
+
+## fast.data
+DataPointList: changed the constructor.
+DataPoint: changed constructors; added a new function getSkill().
+
 
