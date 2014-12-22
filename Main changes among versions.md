@@ -1,4 +1,4 @@
-# Changes from 1.1.0 to 1.1.1
+# from 1.1.0 to 1.1.1
 ## fast.experimenter.Run
 1.1.1: Several places have been changed to  
 `predWriter.write("actualLabel,predLabel,predProb,student,kc\n");`  
@@ -16,6 +16,11 @@
 			ArrayList<String> aHmmSequence, ArrayList<Double> probs,
 			ArrayList<Integer> labels, ArrayList<Integer> actualLabels,
 			ArrayList<Integer> trainTestIndicators, ArrayList<double[]> features)` 
+
+1.1.0, deprecated:
+`public FeatureHMM trainOneHmm(int foldId, int runId, String currentKc_,
+			int hmmId, ArrayList<String> aHmmSequences, Bijection devSkills,
+			ArrayList<ArrayList<String>> devHmmsSequences)`
 
 ## fast.experimenter.Predict
 
@@ -75,7 +80,7 @@ Following function has been removed:
 			String skillName)`  
 
 ## fast.experimenter.Opts  
-Several options (not affecting .conf) have been deprecated.
+Several options (not affecting .conf) have been deprecated (removed).
 
 ## fast.experimenter.Evaluation  
 1.1.1:  
