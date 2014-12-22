@@ -15,7 +15,7 @@ Currently, it is ordered by KC, student (and preserving the record order within 
    * all-models-evaluation-metrics.eval: compares only the average evaluation metrics of across different folds(runs) for each model;
 * evaluation.log: This file maintains the log of each time's evaluation results.
 
-* finalHmmParameters.txt: This file maintains the HMM parameters.
-* finalFeatureWeights.txt: This file contains the feature values for guess and slip probabilities.
+* finalHmmParameters.txt: This file maintains the HMM parameters. Caution: known(mastered) state doesn't neccessarily correspond to 1.
+* finalFeatureWeights.txt: This file contains the feature values for guess and slip probabilities. Caution: known(mastered) state doesn't neccessarily correspond to hidden1.
 
 * main.log: This file contains the basic information of running FAST (configuration, log likelihood changes, etc.).
