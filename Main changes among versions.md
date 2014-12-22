@@ -4,6 +4,7 @@
 * fast.experimenter.Experimenter  
 * fast.experimenter.Opts  
 * fast.experimenter.Evaluation  
+* fast.evaluation.evaluationGeneral
 * fast.data.DataPointList  
 * fast.data.DataPoint  
 * fast.hmmfeatures.BaumWelchLearner
