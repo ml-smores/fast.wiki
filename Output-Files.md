@@ -4,7 +4,7 @@ OUTPUT FILE
 * "XXX.pred"  
 Currently, it is ordered by KC, student (and preserving the record order within a KC-student), which may not be the same as the original ordering in test set (unless you just have one HMM in test set). 
 
-The three columns actualLabel,predLabel, predProb are: 
+The columns actualLabel,predLabel,predProb,probKnow,student,kc are: 
    * actual student responses(correct or incorrect)
    * predicted student responses
    * predicted probability of getting correct responses
