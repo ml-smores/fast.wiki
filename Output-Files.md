@@ -2,12 +2,15 @@ OUTPUT FILE
 ===========
 
 * "XXX.pred"  
-Currently, it is ordered by KC, student (and preserving the record order within a KC-student), which may not be consistent with the original ordering in test set. We are working on a new version to print out KC and student for matching.
+Currently, it is ordered by KC, student (and preserving the record order within a KC-student), which may not be the same as the original ordering in test set (unless you just have one HMM in test set). 
 
 The three columns actualLabel,predLabel, predProb are: 
    * actual student responses(correct or incorrect)
    * predicted student responses
    * predicted probability of getting correct responses
+   * predicted probability of known/mastered (before updating by current observed correctness)
+   * student
+   * KC
 
 * "XXX.eval": 
    * modelName.eval: modelName is specified by your configuration file. This file contains a row of evaluation metrics for each fold(run), and the last row corresponds to the average evaluation metrics across different folds(runs).
