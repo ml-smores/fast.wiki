@@ -70,7 +70,7 @@
 			BufferedWriter trainPredWriter)`  
 
 ## fast.experimenter.Experimenter  
-Following function has been removed:
+Following function has been removed:  
 `public FeatureHMM doTrain(StudentList trainSequences, StudentList devSequences,
 			String skillName)`  
 
