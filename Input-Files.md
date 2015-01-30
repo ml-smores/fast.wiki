@@ -62,7 +62,8 @@ If you have the kind of data split where some beginning records from a student-s
 
 	* modelName: FAST|KT  Would choose whether to run Knowledge Tracing or FAST (Now by default, when you run FAST, it only parameterizes the emission probabilities. We will release the version allowing parameterizing also transition probabilities soon).
 	* allowForget: True|False. If allowForget=false, then p(forget)=0, i.e. p(unknown|known)=0.
-	
+	* differentRandomStartSeed: True|False. By default false. If you set it true, then it will use current date in millisecond long type as random seed to initialize the parameters, which may get significantly different prediction (due to EM local optimal problem).
+
 	* inDir: input files' directory. By default, training file: train0.txt; testing file: test0.txt.
 	* outDir: output prediction and evaluation and log files' directory
 	* allModelComparisonOutDir: for output evaluation file containing all models runned before for comparing different models.)
