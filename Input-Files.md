@@ -71,7 +71,7 @@ If you have the kind of data split where some beginning records from a student-s
 	* trainInFilePrefix: the prefix of training set file(s).
 	* testInFilePrefix: the prefix of testing set file(s).
 	* inFileSuffix: the file Suffix of training and testing set file(s).
-	* testSingleFile: If testSingleFile=true, then numFolds should be set to 1; otherwise, FAST can automatically retrieve multiple train and test files according to specified numFolds.
+	* testSingleFile: If testSingleFile=true, then numFolds should be set to 1, FAST just runs on one train and test pairs; If testSingleFile=false, FAST can automatically retrieve multiple train and test files according to specified numFolds (e.g., if testSingleFile=false and numFolds=2, then FAST will find files according to trainInFilePrefix, testInFilePrefix, inFileSuffix with file id 0-1, e.g., train0.txt, train1.txt, test0.txt, test1.txt).
 	* numFolds: this is the number of train and test pairs, which is used for FAST automatically retrieving multiple train and test files. 
 		
 	File will be named by trainInFilePrefix(testInFilePrefix) + id + inFileSuffix with id equals to current fold id (starting from 0). For example, if numFolds=5, trainInFilePrefix=train, testInFilePrefix=test, and inFileSuffix=.txt, then there should be 5 pairs of train and test files in the inDir and they should be named by train0.txt, train1.txt...train4.txt, and test0.txt, test1.txt ... test4.txt.
