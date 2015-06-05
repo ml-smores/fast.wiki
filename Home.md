@@ -14,3 +14,4 @@ Congratulations! You just trained a student model (with student and item feature
 * [[Compiling and Eclipse Setup|Compiling]]
 * [[Error Messages|Error Messages]]
 * [[Main Changes Among Versions|Main Changes Among Versions]]
+* [[Related Work applying FAST|Related Work applying FAST]]
