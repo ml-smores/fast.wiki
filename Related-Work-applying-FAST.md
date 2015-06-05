@@ -1,3 +1,2 @@
-* _Yun Huang, José González-Brenes, Rohit Kumar and Peter Brusilovsky. A Framework for Multifaceted Evaluation of Student Models. In: Proceedings of the 8th International Conference on Educational Data Mining (EDM 2015), Madrid, Spain. (http://www.educationaldatamining.org/EDM2015/uploads/papers/paper_164.pdf)_  
-
+* **Yun Huang, José González-Brenes, Rohit Kumar and Peter Brusilovsky. A Framework for Multifaceted Evaluation of Student Models. In: Proceedings of the 8th International Conference on Educational Data Mining (EDM 2015), Madrid, Spain. (http://www.educationaldatamining.org/EDM2015/uploads/papers/paper_164.pdf)**  
 In this work, we found out that FAST with both transition and emission features generally speaking gives more plausible, consistent and accurate results comparing with KT. However, these three aspects of FAST depend on how we design the features and which probabilities we parameterize.
