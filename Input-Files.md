@@ -54,10 +54,10 @@ If you have the kind of data split where some beginning records from a student-s
 * We provided some example configuration file in input/XXX.conf with some default values. However, you could add other options into the file according to your need.
 * Here are the basic options:
 
-	* modelName: FAST|KT. modelName should contain either "FAST" or "KT" in the string (capital letters)
-	* inDir: for getting input files(train and test).
-	* outDir: for getting output prediction files and log files.
-	* trainInFilePrefix: the prefix of training set file(s).
+	* ```modelName```: FAST|KT. modelName should contain either "FAST" or "KT" in the string (capital letters)
+	* ```inDir```: for getting input files(train and test).
+	* ```outDir```: for getting output prediction files and log files.
+	* ```trainInFilePrefix```: the prefix of training set file(s).
 	* testInFilePrefix: the prefix of testing set file(s).
 	* inFileSuffix: the file suffix of training and testing set file(s).
 	* nbFiles: used to decide how many train-test pairs so that the code can read train-test files automatically (e.g. if nbFiles=10, trainInFilePrefix="train", testInFilePrefix="test", inFileSuffix=".csv", then the code automatically reads train0.csv~train9.csv.
