@@ -13,12 +13,13 @@ Currently, it is ordered by KC, student (and preserving the record order within 
    * problem
    * step
 
-* ```XXX_Evaluation.csv```  Evaluation files including:  
+* ```XXX_Evaluation.csv``` :  
+Evaluation files including:  
    * predictive performance metrics on test set
    * plausibility metrics (see our EDM15 [paper](http://www.educationaldatamining.org/EDM2015/uploads/papers/paper_164.pdf)).
    * training information.
 
-* ```XXX_Parameters.csv```  
+* ```XXX_Parameters.csv``` :  
 This file maintains the HMM basic parameters and feature coefficients.
 
 * ```Runtime.log```  
