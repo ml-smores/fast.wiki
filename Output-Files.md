@@ -7,7 +7,7 @@ Currently, it is ordered by KC, student (and preserving the record order within 
    * predLabel: predicted student responses.
    * predProbCorrect: predicted probability of getting correct responses.
    * priorProbKnown: predicted probability of known/mastered before updating by current observed correctness.
-   * posteriorProbKNown: predicted probability of known/mastered after updating by current observed correctness (before doing transition to next hidden state).
+   * posteriorProbKnown: predicted probability of known/mastered after updating by current observed correctness (before doing transition to next hidden state).
    * student
    * kc: a skill.
    * problem
