@@ -62,10 +62,10 @@ If you have the kind of data split where some beginning records from a student-s
     * ```inFileSuffix```: the file suffix of training and testing set file(s).  
     * ```nbFiles```: used to decide how many train-test pairs so that the code can read train-test files automatically (e.g. if nbFiles=10, trainInFilePrefix="train", testInFilePrefix="test", inFileSuffix=".csv", then the code automatically reads train0.csv~train9.csv.  
     * trainInFilePrefix combined with nbFiles and inFileSuffix is used for retrieving train file. If trainInFilePrefix="train" and inFileSuffix=".csv", then (1) if nbFiles=1, train file will be "train0.csv", (2) if nbFiles>1, train file will be automatically configured with an increasing id as surfix. e.g., "train1.txt" for the 2nd file. Same rule apply for test files.
-    *```nbRandomRestart```: used for specifying how many random starts (for initialing parameters) for each HMM(KC).  
-    *```parameterizing```: true|false. If use features(FAST), then please configure parameterizing=true.  
-    *```parameterizingInit```: true|false. parameterizingInit will parameterize initial probabilities.  
-    *```parameterizingTran```: true|false. parameterizingTran will parameterize transition probabilities.  
+    * ```nbRandomRestart```: used for specifying how many random starts (for initialing parameters) for each HMM(KC).  
+    * ```parameterizing```: true|false. If use features(FAST), then please configure parameterizing=true.  
+    * ```parameterizingInit```: true|false. parameterizingInit will parameterize initial probabilities.  
+    * ```parameterizingTran```: true|false. parameterizingTran will parameterize transition probabilities.  
     * ```parameterizingEmit```: true|false. parameterizingEmit will parameterize emission probabilities.  
     * ```forceUsingAllInputFeatures```: true|false. If forceUsingInputFeatures=true, it allows you to use all input features without differentiating which probability to be parameterized (initial/transition/emission); Otherwise the code uses "init_", "tran_" or "emit_" prefix to recognize corresponding feature columns for initial, transition or emission probabilities (e.g., "tran_feature_XXX").  
 
@@ -74,15 +74,15 @@ If you have the kind of data split where some beginning records from a student-s
     * ```EMMaxIters```: EMMaxIters is used for the maximum iteration of outer EM. Setting smaller value could make training stop earlier, yet could decrease accuracy.
     * ```LBFGSMaxIters```: LBFGSMaxIters is used for the maximum iteration of inner LBFGS. Setting smaller value could make training stop earlier, yet could decrease accuracy.
     * ```EMTolerance```: EMTolerance is used to decide the convergence of outer EM. Setting bigger value could make training stop earlier, yet could decrease accuracy.
-    *```LBFGSTolerance```: LBFGSTolerance is used to decide the convergence of inner LBFGS. Setting bigger value could make training stop earlier, yet could decrease accuracy.
-    *```initialK0```: double. initialK0 is for specifying KT init(Prob(known)). By default the code initializes randomly (initialK0=-1).
-    *```initialT```: double. initialT is for specifying KT learn(Prob(known|unknown)). By default the code initializes randomly (initialT=-1).
-    *```initialG```: double. initialG is for specifying KT guess(Prob(correct|unknown)). By default the code initializes randomly (initialG=-1).
-    *```initialS```: double. initialS is for specifying KT slip(Prob(incorrect|known)). By default the code initializes randomly (initialS=-1).
-    *```bias```: true|false. By default bias=true. bias=true means adding a bias(intercept) to the featue space (By default, different hidden states will use differnt biases). bias can only be false for KT.
-    *```initialFeatureWeightsBounds```: double: initialWeightsBounds is for deciding initial lower and upper bound for each feature coefficient. By default 10.0.
-    *```LBFGSRegWeight```: double. For LBFGS, regulariztion term is sum_i[ c *(w_i - b)^2 ] where c is regularization weight(LBFGSRegWeight) and b is regularization bias(LBFGSRegBias).
-    *```LBFGSRegBias```: double. For LBFGS, regulariztion term is sum_i[ c *(w_i - b)^2 ] where c is regularization weight(LBFGSRegWeight) and b is regularization bias(LBFGSRegBias).
+    * ```LBFGSTolerance```: LBFGSTolerance is used to decide the convergence of inner LBFGS. Setting bigger value could make training stop earlier, yet could decrease accuracy.
+    * ```initialK0```: double. initialK0 is for specifying KT init(Prob(known)). By default the code initializes randomly (initialK0=-1).
+    * ```initialT```: double. initialT is for specifying KT learn(Prob(known|unknown)). By default the code initializes randomly (initialT=-1).
+    * ```initialG```: double. initialG is for specifying KT guess(Prob(correct|unknown)). By default the code initializes randomly (initialG=-1).
+    * ```initialS```: double. initialS is for specifying KT slip(Prob(incorrect|known)). By default the code initializes randomly (initialS=-1).
+    * ```bias```: true|false. By default bias=true. bias=true means adding a bias(intercept) to the featue space (By default, different hidden states will use differnt biases). bias can only be false for KT.
+    * ```initialFeatureWeightsBounds```: double: initialWeightsBounds is for deciding initial lower and upper bound for each feature coefficient. By default 10.0.
+    * ```LBFGSRegWeight```: double. For LBFGS, regulariztion term is sum_i[ c *(w_i - b)^2 ] where c is regularization weight(LBFGSRegWeight) and b is regularization bias(LBFGSRegBias).
+    * ```LBFGSRegBias```: double. For LBFGS, regulariztion term is sum_i[ c *(w_i - b)^2 ] where c is regularization weight(LBFGSRegWeight) and b is regularization bias(LBFGSRegBias).
 
 * You can also see the above explanation of configuration options by typing following command and checking those variables with prefix "Options.":   
 ```java -jar fast-2.0.0-final.jar -help```
