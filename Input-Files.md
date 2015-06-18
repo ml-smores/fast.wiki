@@ -54,10 +54,10 @@ If you have the kind of data split where some beginning records from a student-s
 * We provided some example configuration file in input/XXX.conf with some default values. However, you could add other options into the file according to your need.
 * Here are the basic options:
 
-	* ```modelName```: FAST|KT. modelName should contain either "FAST" or "KT" in the string (capital letters)
-	* ```inDir```: for getting input files(train and test).
-	* ```outDir```: for getting output prediction files and log files.
-	* ```trainInFilePrefix```: the prefix of training set file(s).
+    * ```modelName```: FAST|KT. modelName should contain either "FAST" or "KT" in the string (capital letters)  
+    * ```inDir```: for getting input files(train and test).  
+    * ```outDir```: for getting output prediction files and log files.  
+    * ```trainInFilePrefix```: the prefix of training set file(s).
 	* ```testInFilePrefix```: the prefix of testing set file(s).
 	* ```inFileSuffix```: the file suffix of training and testing set file(s).
 	* ```nbFiles```: used to decide how many train-test pairs so that the code can read train-test files automatically (e.g. if nbFiles=10, trainInFilePrefix="train", testInFilePrefix="test", inFileSuffix=".csv", then the code automatically reads train0.csv~train9.csv.
@@ -68,7 +68,6 @@ If you have the kind of data split where some beginning records from a student-s
         * ```parameterizingTran```: true|false. parameterizingTran will parameterize transition probabilities.  
         * ```parameterizingEmit```: true|false. parameterizingEmit will parameterize emission probabilities.  
         * ```forceUsingAllInputFeatures```: true|false. If forceUsingInputFeatures=true, it allows you to use all input features without differentiating which probability to be parameterized (initial/transition/emission); Otherwise the code uses "init_", "tran_" or "emit_" prefix to recognize corresponding feature columns for initial, transition or emission probabilities (e.g., "tran_feature_XXX").  
-
 * Here are some more advanced options:  
 
         *```EMMaxIters```: EMMaxIters is used for the maximum iteration of outer EM. Setting smaller value could make training stop earlier, yet could decrease accuracy.  
