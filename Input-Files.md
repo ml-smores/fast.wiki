@@ -61,7 +61,7 @@ If you have the kind of data split where some beginning records from a student-s
     * ```testInFilePrefix```: the prefix of testing set file(s).  
     * ```inFileSuffix```: the file suffix of training and testing set file(s).  
     * ```nbFiles```: used to decide how many train-test pairs so that the code can read train-test files automatically (e.g. if nbFiles=10, trainInFilePrefix="train", testInFilePrefix="test", inFileSuffix=".csv", then the code automatically reads train0.csv~train9.csv.  
-    * trainInFilePrefix combined with nbFiles and inFileSuffix is used for retrieving train file. If trainInFilePrefix="train" and inFileSuffix=".csv", then (1) if nbFiles=1, train file will be "train0.csv", (2) if nbFiles>1, train file will be automatically configured with an increasing id as surfix. e.g., "train1.txt" for the 2nd file. Same rule apply for test files.  
+    * trainInFilePrefix combined with nbFiles and inFileSuffix is used for retrieving train file. If trainInFilePrefix="train" and inFileSuffix=".csv", then (1) if nbFiles=1, train file will be "train0.csv", (2) if nbFiles>1, train file will be automatically configured with an increasing id as surfix. e.g., "train1.txt" for the 2nd file. Same rule apply for test files.
     *```nbRandomRestart```: used for specifying how many random starts (for initialing parameters) for each HMM(KC).  
     *```parameterizing```: true|false. If use features(FAST), then please configure parameterizing=true.  
     *```parameterizingInit```: true|false. parameterizingInit will parameterize initial probabilities.  
@@ -71,9 +71,9 @@ If you have the kind of data split where some beginning records from a student-s
 
 * Here are some more advanced options:  
 
-    *```EMMaxIters```: EMMaxIters is used for the maximum iteration of outer EM. Setting smaller value could make training stop earlier, yet could decrease accuracy.
-    *```LBFGSMaxIters```: LBFGSMaxIters is used for the maximum iteration of inner LBFGS. Setting smaller value could make training stop earlier, yet could decrease accuracy.
-    *```EMTolerance```: EMTolerance is used to decide the convergence of outer EM. Setting bigger value could make training stop earlier, yet could decrease accuracy.
+    * ```EMMaxIters```: EMMaxIters is used for the maximum iteration of outer EM. Setting smaller value could make training stop earlier, yet could decrease accuracy.
+    * ```LBFGSMaxIters```: LBFGSMaxIters is used for the maximum iteration of inner LBFGS. Setting smaller value could make training stop earlier, yet could decrease accuracy.
+    * ```EMTolerance```: EMTolerance is used to decide the convergence of outer EM. Setting bigger value could make training stop earlier, yet could decrease accuracy.
     *```LBFGSTolerance```: LBFGSTolerance is used to decide the convergence of inner LBFGS. Setting bigger value could make training stop earlier, yet could decrease accuracy.
     *```initialK0```: double. initialK0 is for specifying KT init(Prob(known)). By default the code initializes randomly (initialK0=-1).
     *```initialT```: double. initialT is for specifying KT learn(Prob(known|unknown)). By default the code initializes randomly (initialT=-1).
