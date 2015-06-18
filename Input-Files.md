@@ -16,24 +16,18 @@ IMPORTANT:
 
 ### MANDATORY COLUMNS:
 
-* student COLUMN:
-Integer or string.  
-This column identifies sequences. 
-All observations with the same "student" id will be placed in the same sequence.
+* student COLUMN: Integer or string.  
+This column identifies sequences. All observations with the same "student" id will be placed in the same sequence.
 
-* KC COLUMN:
-Integer or string.
-This column identifies an HMM model, and therefore is useful for training multiple KCs.
-The model will learn parameters for each KC individually.
-(You can put multiple KCs as features if you have multiple KCs per item/record, see files with prefix "FAST+subskill"). 
+* KC COLUMN: Integer or string.  
+This column identifies an HMM model. Currently we only treat each observation mapping to one KC. The model will learn parameters for each KC(HMM) individually. However, you can put multiple KCs as features (in feature COLUMNS) if you have multiple KCs per item/record, and specify a more coarse-grained KC name here in KC column. See files with prefix "FAST+subskill". 
 
-* outcome COLUMN:
-correct | incorrect
+* outcome COLUMN: correct | incorrect  
 We only support binary HMMs.
 
 
 ### OPTIONAL COLUMNS:
-* FEATURE COLUMNS:
+* feature COLUMNS:
 Feature columns should have prefix features_ or *features_.
     * Features must be numeric.  This is not a limitation, because string or categorical variables can be coded as binary features.  For example if you have a single feature that may take values red, green and blue, you could encode this as two different features (red = {0|1}, green={0,1}), or as three binary features (blue={0,1}).
 	* Features that are marked with a star (*) have coefficients shared by both latent states (mastery and not mastery). See files with prefix "FAST+subskill".
