@@ -22,5 +22,5 @@ Evaluation files including:
 * ```XXX_Parameters.csv``` :  
 This file maintains the HMM basic parameters and feature coefficients.
 
-* ```Runtime.log```  
+* ```Runtime.log``` :  
 This file contains the basic runtime information (configuration, log likelihood changes, etc.).
