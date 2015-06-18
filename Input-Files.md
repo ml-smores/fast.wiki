@@ -71,18 +71,18 @@ If you have the kind of data split where some beginning records from a student-s
 
 * Here are some more advanced options:  
 
-    *```EMMaxIters```: EMMaxIters is used for the maximum iteration of outer EM. Setting smaller value could make training stop earlier, yet could decrease accuracy.  
-    *```LBFGSMaxIters```: LBFGSMaxIters is used for the maximum iteration of inner LBFGS. Setting smaller value could make training stop earlier, yet could decrease accuracy.  
-    *```EMTolerance```: EMTolerance is used to decide the convergence of outer EM. Setting bigger value could make training stop earlier, yet could decrease accuracy.  
-    *```LBFGSTolerance```: LBFGSTolerance is used to decide the convergence of inner LBFGS. Setting bigger value could make training stop earlier, yet could decrease accuracy.  
-    *```initialK0```: double. initialK0 is for specifying KT init(Prob(known)). By default the code initializes randomly (initialK0=-1).  
-    *```initialT```: double. initialT is for specifying KT learn(Prob(known|unknown)). By default the code initializes randomly (initialT=-1).  
-    *```initialG```: double. initialG is for specifying KT guess(Prob(correct|unknown)). By default the code initializes randomly (initialG=-1).  
-    *```initialS```: double. initialS is for specifying KT slip(Prob(incorrect|known)). By default the code initializes randomly (initialS=-1).  
-    *```bias```: true|false. By default bias=true. bias=true means adding a bias(intercept) to the featue space (By default, different hidden states will use differnt biases). bias can only be false for KT.  
-    *```initialFeatureWeightsBounds```: double: initialWeightsBounds is for deciding initial lower and upper bound for each feature coefficient. By default 10.0.  
-    *```LBFGSRegWeight```: double. For LBFGS, regulariztion term is sum_i[ c *(w_i - b)^2 ] where c is regularization weight(LBFGSRegWeight) and b is regularization bias(LBFGSRegBias).  
-    *```LBFGSRegBias```: double. For LBFGS, regulariztion term is sum_i[ c *(w_i - b)^2 ] where c is regularization weight(LBFGSRegWeight) and b is regularization bias(LBFGSRegBias).  
+    *```EMMaxIters```: EMMaxIters is used for the maximum iteration of outer EM. Setting smaller value could make training stop earlier, yet could decrease accuracy.
+    *```LBFGSMaxIters```: LBFGSMaxIters is used for the maximum iteration of inner LBFGS. Setting smaller value could make training stop earlier, yet could decrease accuracy.
+    *```EMTolerance```: EMTolerance is used to decide the convergence of outer EM. Setting bigger value could make training stop earlier, yet could decrease accuracy.
+    *```LBFGSTolerance```: LBFGSTolerance is used to decide the convergence of inner LBFGS. Setting bigger value could make training stop earlier, yet could decrease accuracy.
+    *```initialK0```: double. initialK0 is for specifying KT init(Prob(known)). By default the code initializes randomly (initialK0=-1).
+    *```initialT```: double. initialT is for specifying KT learn(Prob(known|unknown)). By default the code initializes randomly (initialT=-1).
+    *```initialG```: double. initialG is for specifying KT guess(Prob(correct|unknown)). By default the code initializes randomly (initialG=-1).
+    *```initialS```: double. initialS is for specifying KT slip(Prob(incorrect|known)). By default the code initializes randomly (initialS=-1).
+    *```bias```: true|false. By default bias=true. bias=true means adding a bias(intercept) to the featue space (By default, different hidden states will use differnt biases). bias can only be false for KT.
+    *```initialFeatureWeightsBounds```: double: initialWeightsBounds is for deciding initial lower and upper bound for each feature coefficient. By default 10.0.
+    *```LBFGSRegWeight```: double. For LBFGS, regulariztion term is sum_i[ c *(w_i - b)^2 ] where c is regularization weight(LBFGSRegWeight) and b is regularization bias(LBFGSRegBias).
+    *```LBFGSRegBias```: double. For LBFGS, regulariztion term is sum_i[ c *(w_i - b)^2 ] where c is regularization weight(LBFGSRegWeight) and b is regularization bias(LBFGSRegBias).
 
 * You can also see the above explanation of configuration options by typing following command and checking those variables with prefix "Options.":   
 ```java -jar fast-2.0.0-final.jar -help```
