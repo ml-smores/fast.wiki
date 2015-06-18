@@ -1,7 +1,7 @@
 OUTPUT FILE
 ===========
 
-* ```XXX_Prediction.csv```:  
+* ```XXX_Prediction.csv``` :  
 Currently, it is ordered by KC, student (and preserving the record order within a KC-student), which may not be the same as the original ordering in test set (unless you just have one HMM in test set). 
    * actualLabel: actual student responses(correct or incorrect).
    * predLabel: predicted student responses.
