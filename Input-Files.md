@@ -63,11 +63,12 @@ If you have the kind of data split where some beginning records from a student-s
     * ```nbFiles```: used to decide how many train-test pairs so that the code can read train-test files automatically (e.g. if nbFiles=10, trainInFilePrefix="train", testInFilePrefix="test", inFileSuffix=".csv", then the code automatically reads train0.csv~train9.csv.  
     * trainInFilePrefix combined with nbFiles and inFileSuffix is used for retrieving train file. If trainInFilePrefix="train" and inFileSuffix=".csv", then (1) if nbFiles=1, train file will be "train0.csv", (2) if nbFiles>1, train file will be automatically configured with an increasing id as surfix. e.g., "train1.txt" for the 2nd file. Same rule apply for test files.  
     *```nbRandomRestart```: used for specifying how many random starts (for initialing parameters) for each HMM(KC).  
-    *```parameterizing```: true|false. If use features(FAST), then please configure parameterizing=true.
+    *```parameterizing```: true|false. If use features(FAST), then please configure parameterizing=true.  
     *```parameterizingInit```: true|false. parameterizingInit will parameterize initial probabilities.  
     *```parameterizingTran```: true|false. parameterizingTran will parameterize transition probabilities.  
     * ```parameterizingEmit```: true|false. parameterizingEmit will parameterize emission probabilities.  
     * ```forceUsingAllInputFeatures```: true|false. If forceUsingInputFeatures=true, it allows you to use all input features without differentiating which probability to be parameterized (initial/transition/emission); Otherwise the code uses "init_", "tran_" or "emit_" prefix to recognize corresponding feature columns for initial, transition or emission probabilities (e.g., "tran_feature_XXX").  
+
 * Here are some more advanced options:  
 
     *```EMMaxIters```: EMMaxIters is used for the maximum iteration of outer EM. Setting smaller value could make training stop earlier, yet could decrease accuracy.  
