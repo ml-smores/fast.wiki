@@ -1,21 +1,25 @@
 OUTPUT FILE
 ===========
 
-* "XXX.pred"  
+* "XXX_Prediction.csv"  
 Currently, it is ordered by KC, student (and preserving the record order within a KC-student), which may not be the same as the original ordering in test set (unless you just have one HMM in test set). The columns actualLabel,predLabel,predProb,probKnow,student,kc are: 
-   * actual student responses(correct or incorrect)
-   * predicted student responses
-   * predicted probability of getting correct responses
-   * predicted probability of known/mastered (before updating by current observed correctness)
+   * actual student responses(correct or incorrect).
+   * predicted student responses.
+   * predicted probability of getting correct responses.
+   * predicted probability of known/mastered before updating by current observed correctness.
+   * predicted probability of known/mastered after updating by current observed correctness (before doing transition to next hidden state).
    * student
-   * KC
+   * kc
+   * problem
+   * step
 
-* "XXX.eval": 
-   * modelName.eval: modelName is specified by your configuration file. This file contains a row of evaluation metrics for each fold(run), and the last row corresponds to the average evaluation metrics across different folds(runs).
-   * all-models-evaluation-metrics.eval: compares only the average evaluation metrics of across different folds(runs) for each model;
-* evaluation.log: This file maintains the log of each time's evaluation results.
+* "XXX_Evaluation.csv": 
+Evaluation files including:
+   * predictive performance metrics on test set
+   * plausibility metrics (see our EDM15 paper mentioned in related work in this wiki).
+   * training information.
 
-* finalHmmParameters.txt: This file maintains the HMM parameters. Caution: known(mastered) state doesn't neccessarily correspond to 1.
-* finalFeatureWeights.txt: This file contains the feature values for guess and slip probabilities. Caution: known(mastered) state doesn't neccessarily correspond to hidden1.
+* "XXX_Parameters.csv": 
+This file maintains the HMM basic parameters and feature coefficients.
 
-* main.log: This file contains the basic information of running FAST (configuration, log likelihood changes, etc.).
+* Runtime.log: This file contains the basic runtime information (configuration, log likelihood changes, etc.).
