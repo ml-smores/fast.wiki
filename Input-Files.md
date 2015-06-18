@@ -28,7 +28,7 @@ We only support binary HMMs.
 
 
 ### OPTIONAL COLUMNS:
-* feature COLUMNS: Number
+* feature COLUMNS: Number  
 Feature columns should contain string "feature".
     * Features must be numeric.  This is not a limitation, because string or categorical variables can be coded as binary features.  For example if you have a single feature that may take values red, green and blue, you could encode this as two different features (red = {0|1}, green={0,1}), or as three binary features (blue={0,1}).
     * By default, all input features will be used to parameterize the probabilites you specified; otherwise, you need to add "init_", "tran_" or "emit_" prefix to "feature" and specify forceUsingAllInputFeatures=true to differentiate features used for initial, transition or emission probabilites.
