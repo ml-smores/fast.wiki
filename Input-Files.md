@@ -10,8 +10,9 @@ Data files have names with the pattern  ```prefix-X-suffix``` (e.g. train0.txt).
 
 IMPORTANT:
 * The input requires a line per observation. The input only requires that lines are sorted by time within a student. This means that the order of students or Knowledge Components (KCs)  doesn't matter as long as the input is sorted over time. 
-* The test file shouldn't have new KCs (HMMs), i.e. the code won't predict for the new KC(HMM) that it didn't train on
+* The test file shouldn't have new KCs (HMMs), i.e. the code won't predict for the new KC(HMM) that it didn't train on.
 * The test file should have the same feature columns (indicated by features_XXX or *features_XXX) as train file.
+* Make sure don't use tab (\t), comma (,) or space( ) when specifying names and values in the input train and test files. The code will use them as delimiter by default.
 
 
 ### MANDATORY COLUMNS:
@@ -71,4 +72,3 @@ If you have the kind of data split where some beginning records from a student-s
 
 * See the details of configuration options by typing following command and checking those variables with prefix "Options.":   
 ```java -jar fast-2.0.0-final.jar -help```
-
