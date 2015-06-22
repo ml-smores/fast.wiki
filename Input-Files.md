@@ -87,4 +87,4 @@ If you have the kind of data split where some beginning records from a student-s
     * ```LBFGSRegBias```: double. For LBFGS, regulariztion term is sum_i[ c *(w_i - b)^2 ] where c is regularization weight(LBFGSRegWeight) and b is regularization bias(LBFGSRegBias).
 
 * You can also see the above explanation of configuration options by typing following command and checking those variables with prefix "Options.":   
-```java -jar fast-2.0.0-final.jar -help```
+```java -jar fast-2.1.0-final.jar -help```
