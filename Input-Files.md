@@ -71,6 +71,8 @@ If you have the kind of data split where some beginning records from a student-s
 
 * Here are some more advanced options:  
 
+    * ```generateStudentDummy```: generateStudentDummy is for automatically generating binary student dummies (indicators) based on training dataset.
+    * ```generateItemDummy```: generateItemDummy is for automatically generating binary item dummies (indicators) based on training dataset. By default, it treats the "problem" column as the item column (one problem is one item).
     * ```EMMaxIters```: EMMaxIters is used for the maximum iteration of outer EM. Setting smaller value could make training stop earlier, yet could decrease accuracy.
     * ```LBFGSMaxIters```: LBFGSMaxIters is used for the maximum iteration of inner LBFGS. Setting smaller value could make training stop earlier, yet could decrease accuracy.
     * ```EMTolerance```: EMTolerance is used to decide the convergence of outer EM. Setting bigger value could make training stop earlier, yet could decrease accuracy.
