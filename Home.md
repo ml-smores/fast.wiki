@@ -19,4 +19,4 @@ For knowing more about the configuration variables, you can type:
 * [[Compiling and Eclipse Setup|Compiling]]
 * [[Error Messages|Error Messages]]
 * [[Main Changes Among Versions|Main Changes Among Versions]]
-* [[Related Work applying FAST|Related Work applying FAST]]
+* [[Related Work Applying FAST|Related Work Applying FAST]]
