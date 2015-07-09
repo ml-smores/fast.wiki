@@ -1,4 +1,4 @@
-* fast.experimenter: the major package for customized experiments  
+* **fast.experimenter**: the major package for customized experiments  
   * Runner  
     * trainOneHMMOneRestart: the method as an interface to learn parameters  
     * testOneHMMOneRestart: the method as an interface to do prediction 
