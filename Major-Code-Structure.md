@@ -17,6 +17,6 @@
 
 * **fast.data**: the package for major data structures (storing datapoints, sequences).  
 
-* **fast.common**: the package for useful data structures and functions.  
-
 * **fast.evaluation**: the package for evaluation.  
+
+* **fast.common**: the package for useful data structures and functions.  
