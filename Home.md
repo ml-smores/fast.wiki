@@ -17,6 +17,5 @@ For knowing more about the configuration variables, you can type:
 * [[Input Files|Input Files]]
 * [[Output Files|Output Files]]
 * [[Compiling and Eclipse Setup|Compiling]]
-* [[Error Messages|Error Messages]]
-* [[Main Changes Among Versions|Main Changes Among Versions]]
+* [[Major Code Structure|Major Code Structure]]
 * [[Related Work Applying FAST|Related Work Applying FAST]]
