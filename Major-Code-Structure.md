@@ -10,7 +10,7 @@
   * **Learner**: the class as as an interface to initialize and learn parameters 
   * **Predictor**: the class as an interface to do prediction (predict each observed state based on current hidden state and historical observed state)  
   * **FeatureHMM**: the class to store and retrieve HMM parameters, feature weights, probabilities  
-  * **PdfFeatureAwareLogisticRegression**: the class for storing specific HMM parameters, feature weights, probabilities for initial, transition or emission probabilities.  
-  * **BaumWelchLearner**: the class for training HMM with and without features. In the M-step, it utilizes LBFGS class for training the logistic regressons. 
+  * **PdfFeatureAware, PdfFeatureAwareLogisticRegression**: the class for storing specific HMM parameters, feature weights, probabilities for initial, transition or emission probabilities.  
+  * **BaumWelchLearner, BaumWelchScaledLearner**: the class for training HMM with and without features. In the M-step, it utilizes LBFGS class for training the logistic regressons. 
   * **LogisticRegression**: the class as an interface to call LBFGS methods. 
   * **LBFGS**: the class for training logistic regressons in M-step.  
