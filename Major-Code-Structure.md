@@ -1,3 +1,4 @@
+(For version 2.1.1, 2.1.0, 2.0.0)
 * **fast.experimenter**: the package for customized experiments  
   * **Runner**  
     * **trainOneHMMOneRestart**: the method as an interface to learn parameters  
