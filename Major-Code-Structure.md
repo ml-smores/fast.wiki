@@ -1,9 +1,16 @@
-* fast.experimenter: Major package for customized experiments  
+* fast.experimenter: the major package for customized experiments  
   * Runner  
-    * learnOneHMMOneRestart: an interface to construct feature HMMs and learn parameters  
-    * predictOneHMMOneRestart: an interface to do prediction (predict each observed state based on current hidden state and historical observed state).  
-  * Options: configure options
-  * Logger: log parameters, performance prediction (etc.)  
+    * trainOneHMMOneRestart: the method as an interface to learn parameters  
+    * testOneHMMOneRestart: the method as an interface to do prediction 
+    * evaluateOneHMMOneRestart: the method as an interface to do evaluation
+  * Options: the class for configurations
+  * Logger: the class for logging parameters, performance prediction (etc.)  
 
-* fast.featurehmm: Major package for learning, inference, pediction  
-  
+* fast.featurehmm: the major package for learning, inference, pediction  
+  * Learner: the class as as an interface to initialize and learn parameters 
+  * Predictor: the class as an interface to do prediction (predict each observed state based on current hidden state and historical observed state)  
+  * FeatureHMM: the class to store and retrieve HMM parameters, feature weights, probabilities  
+  * PdfFeatureAwareLogisticRegression: the class for storing specific HMM parameters, feature weights, probabilities for initial, transition or emission probabilities.  
+  * BaumWelchLearner: the class for training HMM with and without features. In the M-step, it utilizes LBFGS class for training the logistic regressons. 
+  * LogisticRegression: the class as an interface to call LBFGS methods. 
+  * LBFGS: the class for training logistic regressons in M-step.  
