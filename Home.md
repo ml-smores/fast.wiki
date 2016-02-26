@@ -12,10 +12,3 @@ For Getting a quick walk-through, please check our [tutorial slides](http://www.
 
 For knowing more about the configuration variables, you can type:  
 ``` java -jar fast-2.1.1-final.jar -help ```
-
-# More information
-* [[Input Files|Input Files]]
-* [[Output Files|Output Files]]
-* [[Compiling and Eclipse Setup|Compiling]]
-* [[Major Code Structure|Major Code Structure]]
-* [[Related Work Applying FAST|Related Work Applying FAST]]
