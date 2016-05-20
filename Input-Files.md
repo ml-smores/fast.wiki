@@ -45,7 +45,7 @@ It doesn't matter what you put here so far. However, it may help you to check th
 
 * fold COLUMN: Number (1|-1)  
 By default, all values are 1.
-If you have the kind of data split where some beginning records from a student-skill sequence is used for training and remaining used for testing, then in the test0.txt file, please put the records used for training with fold COLUMN value -1. See files with prefix "FAST+item_split_seq".
+If you have the kind of data split where some beginning records from a student-skill sequence is used for training and remaining used for testing, then in the test file (test0.txt), please put the records used for training with fold COLUMN value -1. However, you can always keep this column as 1 for the training file. See files with prefix "FAST+item_split_seq".
 
 
 
