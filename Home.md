@@ -12,3 +12,5 @@ For Getting a quick walk-through, please check our [tutorial slides](http://www.
 
 For knowing more about the configuration variables, you can type:  
 ``` java -jar fast-2.1.1-final.jar -help ```
+
+In addition, we have a local version tailored to real-world systems performing the online update (receiving observations, performing inference updates one by one rather than in a batch mode), please don't hesitate to contact us if you need it. 
