@@ -38,7 +38,7 @@ Feature columns should contain string "feature".
     * Doing standardization or normalization of features to map them to smaller values might have some benefit (FAST currently has L2-regularization): 1) make coefficients more interpretable and comparable across different units, 2) speed up the training, 3) have more stable model, since "the ridge solutions are not equivariant under scaling of the inputs" (as Hastie,Tibshirani and Friedman points out (page 82 of the pdf or at page 63 of the book)). Yet sometimes standardization or normalization is not suitable due to the feature value distribution (etc.) and will drop the performance. Please do some experimentation.
 
 * problem COLUMN: Number or String  
-You can put the problem/item/question name/id here.
+You can put the problem/item/question name/id here, but the column name should be "problem".
 
 * step COLUMN: Number or String  
 It doesn't matter what you put here so far. However, it may help you to check the results if you use this column to put information identifying the order of the records.
