@@ -3,7 +3,7 @@
 FAST requires (1) Data-files and a (2) Configuration files. Details are as follows. 
 
 
-##Data files
+## Data files
 The data files are the student observations used for training and testing.
 Data files are delimited by tab (\t) or comma (,) and will skip the the preceding or following spaces of the tab or comma. (i.e., it uses regular expression "\\s*[,\t]+\\s*" to split the columns). 
 Data files have names with the pattern  ```prefix-X-suffix``` (e.g. train0.txt). X is a number from 0 to ```nbFiles```.
@@ -50,7 +50,7 @@ If you have the kind of data split where some beginning records from a student-s
 
 
 
-#Configuration
+## Configuration file
 * We provided some example configuration file in input/XXX.conf with some default values. However, you could add other options into the file according to your need.
 * Here are the basic options:
 
