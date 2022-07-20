@@ -20,7 +20,7 @@ IMPORTANT:
 * student COLUMN: Number or String.  
 This column identifies sequences. All observations with the same "student" id will be placed in the same sequence.
 
-* KC COLUMN: Number or String.  
+* KCs COLUMN: Number or String.  
 This column identifies an HMM model. Currently we only treat each observation mapping to one KC. The model will learn parameters for each KC(HMM) individually. However, you can put multiple KCs as features (in feature COLUMNS) if you have multiple KCs per item/record, and specify a more coarse-grained KC name here in KC column. See files with prefix "FAST+subskill". 
 
 * outcome COLUMN: String (correct | incorrect)
