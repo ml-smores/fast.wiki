@@ -1,6 +1,6 @@
 # Description of input
 
-FAST requires (1) Data-files and a (2) Configuration files. Details are as follows. 
+FAST requires (1) Data-files and a (2) Configuration file. Details are as follows. 
 
 
 ## Data files
