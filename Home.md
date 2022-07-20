@@ -14,3 +14,5 @@ For knowing more about the configuration variables, you can type:
 ``` java -jar fast-2.1.1-final.jar -help ```
 
 In addition, we have a local version tailored to real-world systems performing the online update (predicting observations and updating knowledge inference one by one rather than in a batch mode). Please don't hesitate to contact us if you need it. 
+
+Please cite our work (and provide the link https://github.com/ml-smores/fast) if you use our tool in your published papers: González-Brenes, J. P., Huang, Y., & Brusilovsky, P. (2014). General features in knowledge tracing: applications to multiple subskills, temporal item response theory, and expert knowledge. In Proc. 7th Int. Conf. on Educational Data Mining (pp. 84-91).
