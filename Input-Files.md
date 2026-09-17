@@ -88,3 +88,6 @@ If you have the kind of data split where some beginning records from a student-s
 
 * You can also see the above explanation of configuration options by typing following command and checking those variables with prefix "Options.":   
 ```java -jar fast-2.1.0-final.jar -help```
+
+* To run FAST, open a terminal and type the following (Note that "++" is needed for specifying the ".conf" file, and input/ is the directory where the ".conf" file resides):  
+``` java -jar fast-2.1.1-final.jar ++data/IRT_exp/FAST+IRT1.conf  ```
